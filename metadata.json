@@ -1,0 +1,6 @@
+{
+  "name": "NullDust — Your PC, minus the mess.",
+  "description": "Fast, safe and stylish PC cleaner for Windows and macOS — built with Rust, Tauri v2, React and TypeScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
